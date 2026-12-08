@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 15:48:53 UTC",
+  "last_updated": "2026-12-08 04:40:46 UTC",
   "data": {
     "data": [
       {
@@ -23,8 +23,8 @@
         "allowedGearCategories": [],
         "isGenreEnforced": false,
         "copyingAllowed": false,
-        "playing": 144900,
-        "visits": 19673153516,
+        "playing": 78029,
+        "visits": 19680321372,
         "maxPlayers": 40,
         "created": "2024-05-26T16:47:48.617Z",
         "updated": "2026-12-04T01:07:57.615Z",
@@ -37,7 +37,7 @@
         "untranslated_genre_l1": "shooter",
         "isAllGenre": false,
         "isFavoritedByUser": false,
-        "favoritedCount": 99252580,
+        "favoritedCount": 99287706,
         "canonicalUrlPath": "/games/17625359962/RIVALS",
         "isContentRestricted": false,
         "isOfficiallyLicensed": false,
