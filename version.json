@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-25 01:12:20 UTC",
+  "last_updated": "2026-12-25 07:40:37 UTC",
   "data": {
     "data": [
       {
         "id": 6035872082,
         "rootPlaceId": 17625359962,
-        "name": "[\ud83c\udfc6] RIVALS",
+        "name": "[\ud83c\udf84] RIVALS",
         "description": "Welcome to RIVALS, the most intense first person shooter game on Roblox! Challenge other players in 1v1 to 5v5 FPS duels where the first to 5 wins!\n\n\ud83c\udf84 MERRY RIVALSMAS! Celebrate the holidays with our 2026 Festive Event! \u2603\ufe0f\n\ud83c\udf10 RIVALS joins ENC27! \n\n\ud83d\udd2b Challenge someone by stepping on a duel pad!\n\ud83d\udd11 Earn keys to unlock new weapons & skins!\n\ud83d\udcdc Complete contracts to unlock exclusive rewards!\n\ud83c\udfc6 Show off your win streak and climb the leaderboards! \n\n\ud83c\udfae Available on Desktop, Phones, Tablets, XBOX, & PlayStation 5!\n\ud83d\udc9c Like and join the group for exclusive rewards!\n\n\u26a0\ufe0f WARNING: Cheaters will be permanently banned with no second chances, our anticheat & moderators will catch you. Abusing glitches & using sketchy farming methods are also not allowed!\n\n\ud83c\udfc6 RIA25 Best Shooter Experience!\n\ud83c\udfc6 RIA26 Best Shooter Experience!",
         "sourceName": null,
         "sourceDescription": null,
@@ -23,11 +23,11 @@
         "allowedGearCategories": [],
         "isGenreEnforced": false,
         "copyingAllowed": false,
-        "playing": 148007,
-        "visits": 20031865923,
+        "playing": 213994,
+        "visits": 20038756864,
         "maxPlayers": 40,
         "created": "2024-05-26T16:47:48.617Z",
-        "updated": "2026-12-23T16:25:26.048Z",
+        "updated": "2026-12-25T02:07:25.079Z",
         "studioAccessToApisAllowed": false,
         "createVipServersAllowed": false,
         "universeAvatarType": "MorphToR15",
@@ -37,7 +37,7 @@
         "untranslated_genre_l1": "shooter",
         "isAllGenre": false,
         "isFavoritedByUser": false,
-        "favoritedCount": 101012481,
+        "favoritedCount": 101043409,
         "canonicalUrlPath": "/games/17625359962/RIVALS",
         "isContentRestricted": false,
         "isOfficiallyLicensed": false,
